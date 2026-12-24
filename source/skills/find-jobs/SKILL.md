@@ -73,6 +73,11 @@ never conclude "no new jobs" from that alone — look at the rendered page (snap
   is broken and was skipped, and note it in the change log. A silently-skipped board corrupts
   the "N new" tally.
 
+### Optional JSON preview
+
+If the applicant wants to try a US search without browser automation, see the
+[JSON feed example](reference/us-json-example.md). Leave it out of the default sweep.
+
 ### Ad-hoc boards become config
 
 If the user asks you to search a board that is not in `job-boards.md`, and you get a working
